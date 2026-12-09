@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/united-adstir/adstirsdk-swift-package.git",
-            exact: "2.17.9"
+            exact: "2.17.10"
         ),
         .package(
             url: "https://github.com/Unity-Technologies/Unity-Ads-Swift-Package.git",
@@ -33,8 +33,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "UnityAdsAdapter",
-            url: "https://dl.ad-stir.com/sdk/spm/2.17.9/AdstirAdsMediationAdapterUnityAds.xcframework.zip",
-            checksum: "dff541dc615ad4c43fe6adbadedf7b7d39db613409e65a16df3c5c48cdc4da59"
+            url: "https://dl.ad-stir.com/sdk/spm/2.17.10/AdstirAdsMediationAdapterUnityAds.xcframework.zip",
+            checksum: "08fdfdb548b91869ac4b9f1472d3c8838206347ddff4c2c353dab3f056dd2277"
         ),
     ]
 )
